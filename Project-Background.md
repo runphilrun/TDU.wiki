@@ -7,3 +7,8 @@ The project proposal for this project calls for the design and fabrication of a 
 
 ## Where does the code come in?
 The thruster's nozzle has a huge impact on its performance. The fluid mechanics that model nozzle effectiveness are pretty complicated, unfortunately. The goal of this script is to make it easy to see how tweaks in nozzle geometry affect performance and to find the optimal design solution.
+
+## Why Python?
+When approaching engine design, especially with respect to the nozzle, there are many interconnected mathematical relationships that must be considered, and changing one parameter is not always trivial. A script is perfectly suited to perform this job: given a set of inputs that may be varied, compute nozzle performance characteristics. 
+
+While Matlab, Mape or Mathematica are just as capable to do this, I intend to write this script in Python. Python is free, cross-platform, and extensible. For this project, I'll utilize WinPython 3.4.4.2 which includes SciPy, NumPy, SymPy, and matplotlib libraries.
