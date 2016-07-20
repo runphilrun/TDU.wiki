@@ -49,3 +49,7 @@ The configuration file is *config.ini* located in the same directory as the tool
 Each section of the config file corresponds to a class within the main script, and has options that define all user-defined attributes.
 
 Upon startup, the tool creates Prop, Nozzle, and Chamber objects based on `config.ini`.
+
+# Calculations
+For equations and derivations, see *[[Theory]Theory].*
+
