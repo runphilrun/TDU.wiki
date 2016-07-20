@@ -1,10 +1,10 @@
 # Using the Tool
-¯\_(ツ)_/¯
 
 1. Load desired nozzle, propellant, and chamber values into `config.ini`
 2. Enter mass flow rate (as `float`) when prompted.
 3. Pray nothing breaks.
-4. Debug
+4. Log bugs in the [Issue Tracker](https://github.com/runphilrun/ThrusterDesign/issues)
+4. Debug ¯\_(ツ)_/¯
 
 ***
 
