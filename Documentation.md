@@ -22,6 +22,10 @@
 * Load and save engine configurations from/to a file (.ini)
 
 # Code structure
+* [Classes](#classes)
+* [Config](#config)
+* [Input/Output](#input-output)
+
 ## Classes
 Objects of each class may have user-defined attributes, derived attributes, and/or properties. These designations are only relevant in terms of the code theory for this tool.
 
@@ -50,6 +54,9 @@ Each section of the config file corresponds to a class within the main script, a
 
 Upon startup, the tool creates Prop, Nozzle, and Chamber objects based on `config.ini`.
 
+## Input/Output
+.
+***
 # Calculations
 For equations and derivations, see *[[Theory|Theory]].*
 
