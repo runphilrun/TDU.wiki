@@ -17,9 +17,11 @@
 ## Classes
 Objects of each class may have user-defined attributes, derived attributes, and/or properties.
 
-> *User-defined attributes* are set when the instance of an object is created, and represent intensive properties like specific heat ratio or density. These attributes are not intended to be modified after an instance is created.
-> *Derived attributes** are not able to be modified by the user and are defined using other attributes or properties of the object. These attributes allow extensive properties and certain object parameters to be retrieved by a get() method, mostly for convenience. Derived attributes usually define extensive properties like mass or area.
-> *Properties* are easily modified by methods or the user. Properties are intended for parameters that are often changed (during an iterative calculation, for example).
+> **User-defined attributes** are set when the instance of an object is created, and represent intensive properties like specific heat ratio or density. These attributes are not intended to be modified after an instance is created.
+
+> **Derived attributes** are not able to be modified by the user and are defined using other attributes or properties of the object. These attributes allow extensive properties and certain object parameters to be retrieved by a get() method, mostly for convenience. Derived attributes usually define extensive properties like mass or area.
+
+> **Properties** are easily modified by methods or the user. Properties are intended for parameters that are often changed (during an iterative calculation, for example).
 
 ### Prop
 This class defines propellant objects. Each instance has attributes for the gas properties specific to that type of propellant. Gas properties include specific heat ratio and molecular weight.
