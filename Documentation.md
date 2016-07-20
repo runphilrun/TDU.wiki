@@ -1,7 +1,12 @@
 # Using the Tool
 ¯\_(ツ)_/¯
 
-1. Load nozzle, propellant, and chamber values into 
+1. Load desired nozzle, propellant, and chamber values into `config.ini`
+2. Enter mass flow rate (as `float`) when prompted.
+3. Pray nothing breaks.
+4. Debug
+
+***
 
 # Features
 *Implemented features:*
