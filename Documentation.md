@@ -51,5 +51,5 @@ Each section of the config file corresponds to a class within the main script, a
 Upon startup, the tool creates Prop, Nozzle, and Chamber objects based on `config.ini`.
 
 # Calculations
-For equations and derivations, see *[[Theory]Theory].*
+For equations and derivations, see *[Theory](https://github.com/runphilrun/NozzleDesign/wiki/)*
 
