@@ -13,10 +13,10 @@ The thruster's nozzle, propellant, and chamber conditions each have a huge impac
 2. Output simulation data in a useful manner.
 3. Allow the user to easily tweak parameters.
 
-See *Features* in *[[Documentation|Documentation]](https://github.com/runphilrun/NozzleDesign/wiki/Documentation)* for a complete list of implemented and intended features.
+See *Features* in *[[Documentation|Documentation]]* for a complete list of implemented and intended features.
 
 ## Documentation
-See *[Documentation](https://github.com/runphilrun/NozzleDesign/wiki/Documentation).*
+See *[[Documentation|Documentation]].*
 
 # Miscellaneous
 > This section of the wiki is reserved for other concepts or rationale regarding the intent or purpose of this tool (and other meta).
@@ -27,4 +27,4 @@ When approaching engine design, especially with respect to the nozzle, there are
 While Matlab, Mape or Mathematica are just as capable to do this, I intend to write this script in Python. Python is free, cross-platform, and extensible. For this project, I'll utilize WinPython 3.4.4.2 which includes SciPy, NumPy, SymPy, and matplotlib libraries.
 
 ## Let me see the math!
-See *[Theory](https://github.com/runphilrun/NozzleDesign/wiki/Theory).*
+See *[[Theory|Theory]].*
