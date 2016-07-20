@@ -1,5 +1,4 @@
-# Background
-## Introduction
+# Introduction
 Small satellites such as CubeSats require propulsion systems in order to perform orbital maneuvers in Low Earth Orbit (LEO), and the average lifespan of a CubeSat in LEO at an altitude of 400 km is about 4 years. The mission lifetime of such vehicles could be extended by years or even decades given the ability to execute short maneuvers which compensate for orbital decay. A delta-V impulse of roughly 100-300 m/s is sufficient to prolong a CubeSat’s orbit or deorbit the craft from LEO. RIT Space Exploration is pursuing a project which requires a 100 m/s impulse in LEO.
 
 A resistojet is a method of propulsion by which an inert gas stored at ambient temperature, a.k.a. a “cold-gas,” is released from a pressurized vessel (or driven by a pump) is heated by an electric heating element before being expelled out of a nozzle. This system, known as an electrothermal rocket engine, is advantageous for use by small satellites since the engines may be small in size, have few moving parts, and do not use combustible fuels. Resistojet engines produce less thrust than chemical rocket engines, but are more efficient, do not require ignition, and are easy to store for long periods.
