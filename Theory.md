@@ -1,3 +1,7 @@
+## Table of Contents
+* [References](#references)
+* [Assumptions for ideal rocket](#assumptions-for-ideal-rocket)
+
 ## References 
 Sutton, George P., Biblarz, Oscar. *Rocket Propulsion Elements (8th Edition).* 2010.
 
@@ -15,3 +19,4 @@ Sutton, George P., Biblarz, Oscar. *Rocket Propulsion Elements (8th Edition).* 2
 9.    The gas velocity, pressure, temperature, and density are all uniform across any section normal to the nozzle axis.
 10.   Chemical equilibrium is established within the rocket chamber and the gas composition does not change in the nozzle (frozen flow).
 11.   Stored propellants are at room temperature. Cryogenic propellants are at their boiling points.
+
