@@ -13,7 +13,7 @@ The thruster's nozzle, propellant, and chamber conditions each have a huge impac
 2. Output simulation data in a useful manner.
 3. Allow the user to easily tweak parameters.
 
-See *Features* in *[Documentation|Documentation](https://github.com/runphilrun/NozzleDesign/wiki/Documentation)* for a complete list of implemented and intended features.
+See *Features* in *[[Documentation|Documentation]](https://github.com/runphilrun/NozzleDesign/wiki/Documentation)* for a complete list of implemented and intended features.
 
 ## Documentation
 See *[Documentation](https://github.com/runphilrun/NozzleDesign/wiki/Documentation).*
