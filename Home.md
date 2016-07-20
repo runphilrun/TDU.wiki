@@ -18,8 +18,8 @@ See *Features* in *[Documentation](https://github.com/runphilrun/NozzleDesign/wi
 ## Documentation
 See *[Documentation](https://github.com/runphilrun/NozzleDesign/wiki/Documentation).*
 
-# Miscellaneous thoughts
-This section of the wiki is reserved for other concepts or rationale regarding the intent or purpose of this tool (and other meta).
+# Miscellaneous
+> This section of the wiki is reserved for other concepts or rationale regarding the intent or purpose of this tool (and other meta).
 
 ## Why Python?
 When approaching engine design, especially with respect to the nozzle, there are many interconnected mathematical relationships that must be considered, and changing one parameter is not always trivial. A script is perfectly suited to perform this job: given a set of inputs that may be varied, compute nozzle performance characteristics. 
