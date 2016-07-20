@@ -66,3 +66,5 @@ raw output
 # Calculations
 For equations and derivations, see *[[Theory|Theory]].*
 
+Anything specific or interesting about how math is performed here?
+Calculations for arrays are handled by....
