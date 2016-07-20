@@ -1,8 +1,7 @@
 ## References 
-Sutton, George P., Biblarz, Oscar. Rocket Propulsion Elements (8th Edition). 2010.
+Sutton, George P., Biblarz, Oscar. *Rocket Propulsion Elements (8th Edition).* 2010.
 
-This document follows the symbol and formulation conventions used in 
-Rocket Propulsion Elements (Sutton).
+> This document follows the symbol and formulation conventions used in Rocket Propulsion Elements (Sutton).
 
 ## Assumptions for ideal rocket
 1.    The working substance (or chemical reaction products) is homogeneous.
