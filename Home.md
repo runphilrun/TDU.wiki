@@ -5,8 +5,7 @@ A resistojet is a method of propulsion by which an inert gas stored at ambient t
 
 The project proposal for this project calls for the design and fabrication of a resistojet electrothermal engine (using air or helium as fuel) for use by a 1U or 3U CubeSat, with preference to 1U, and a test stand to quantify the performance of the engine.
 
-# This Project
-## Purpose of this tool
+# This tool
 The thruster's nozzle, propellant, and chamber conditions each have a huge impact on performance. The fluid mechanics that model engine effectiveness are pretty complicated, unfortunately. The purpose of this script is to make it easy to see how tweaks in nozzle geometry, propellants, and chamber conditions affect performance and to find the optimal design solution.
 
 ## Scope
@@ -18,6 +17,9 @@ See *Features* in *[Documentation](https://github.com/runphilrun/NozzleDesign/wi
 
 ## Documentation
 See *[Documentation](https://github.com/runphilrun/NozzleDesign/wiki/Documentation).*
+
+# Miscellaneous thoughts
+This section of the wiki is reserved for other concepts or rationale regarding the intent or purpose of this tool (and other meta).
 
 ## Why Python?
 When approaching engine design, especially with respect to the nozzle, there are many interconnected mathematical relationships that must be considered, and changing one parameter is not always trivial. A script is perfectly suited to perform this job: given a set of inputs that may be varied, compute nozzle performance characteristics. 
