@@ -14,3 +14,4 @@ When approaching engine design, especially with respect to the nozzle, there are
 While Matlab, Mape or Mathematica are just as capable to do this, I intend to write this script in Python. Python is free, cross-platform, and extensible. For this project, I'll utilize WinPython 3.4.4.2 which includes SciPy, NumPy, SymPy, and matplotlib libraries.
 
 # Documentation
+See *[Documentation](https://github.com/runphilrun/NozzleDesign/wiki/Documentation).*
