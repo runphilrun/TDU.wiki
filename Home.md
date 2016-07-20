@@ -25,3 +25,6 @@ See *[Documentation](https://github.com/runphilrun/NozzleDesign/wiki/Documentati
 When approaching engine design, especially with respect to the nozzle, there are many interconnected mathematical relationships that must be considered, and changing one parameter is not always trivial. A script is perfectly suited to perform this job: given a set of inputs that may be varied, compute nozzle performance characteristics. 
 
 While Matlab, Mape or Mathematica are just as capable to do this, I intend to write this script in Python. Python is free, cross-platform, and extensible. For this project, I'll utilize WinPython 3.4.4.2 which includes SciPy, NumPy, SymPy, and matplotlib libraries.
+
+## Let me see the math!
+See *[Theory](https://github.com/runphilrun/NozzleDesign/wiki/Theory).*
