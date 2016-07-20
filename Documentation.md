@@ -44,12 +44,12 @@ This class defines nozzle objects. Each instance may be assigned a material dens
 This class defines thruster objects. Each instance contains a Prop, Chamber, and Nozzle object and computes the overall thruster performance. This class is useful when defining or comparing different combinations of Props, Chambers, and Nozzles while keeping their characteristics separate. This class may also be handy for saving configurations.
 
 ## Config
-The configuration file is *config.ini* located in the same directory as the tool. The config file is parsed by the *[ConfigParser](https://docs.python.org/2/library/configparser.html)* module and is formatted as such. (See *(ConfigParserExamples)[https://wiki.python.org/moin/ConfigParserExamples] for formatting help.)
+The configuration file is *config.ini* located in the same directory as the tool. The config file is parsed by the *[ConfigParser](https://docs.python.org/2/library/configparser.html)* module and is formatted as such. (See *[ConfigParserExamples](https://wiki.python.org/moin/ConfigParserExamples) for formatting help.)
 
 Each section of the config file corresponds to a class within the main script, and has options that define all user-defined attributes.
 
 Upon startup, the tool creates Prop, Nozzle, and Chamber objects based on `config.ini`.
 
 # Calculations
-For equations and derivations, see *[Theory](https://github.com/runphilrun/NozzleDesign/wiki/Theory)*
+For equations and derivations, see *[[Theory|Theory]]*
 
