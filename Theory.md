@@ -1,7 +1,3 @@
-## Table of Contents
-* [References](#references)
-* [Assumptions for ideal rocket](#assumptions-for-ideal-rocket)
-
 ## References 
 Sutton, George P., Biblarz, Oscar. *Rocket Propulsion Elements (8th Edition).* 2010.
 
