@@ -28,9 +28,9 @@ While Matlab, Mape or Mathematica are just as capable to do this, I intend to wr
 
 ## What about electric propulsion?
 I do not intend to argue that a cold-gas thruster is the most efficient propulsion method for satellites, especially small ones. A cold-gas or resistojet thruster does have key advantages, though.
-1. Materials and components are relatively cheap and readily accessible. As demonstrated by this project, they're relatively easy to design and fabricate as well.
-2. Non-volatile, non-toxic, inert propellants may be used. Safety first.
-3. Thrust is greater than an electric (hall-effect or ion) engine, and may be throttled.
+* Materials and components are relatively cheap and readily accessible. As demonstrated by this project, they're relatively easy to design and fabricate as well.
+* Non-volatile, non-toxic, inert propellants may be used. Safety first.
+* Thrust is greater than an electric (hall-effect or ion) engine, and may be throttled.
 
 ## Let me see the math!
 See *[[Theory|Theory]].*
