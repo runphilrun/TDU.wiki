@@ -6,7 +6,7 @@ A resistojet is a method of propulsion by which an inert gas stored at ambient t
 The end goal for this project is to design and fabricate a resistojet electrothermal engine (using air or helium as fuel) for use by a 1U or 3U CubeSat, with preference to 1U, and a test stand to quantify the performance of the engine.
 
 # This tool
-The thruster's nozzle, propellant, and chamber conditions each have a huge impact on performance. The fluid mechanics that model engine effectiveness are pretty complicated, unfortunately. The purpose of this script is to make it easy to see how tweaks in nozzle geometry, propellants, and chamber conditions affect performance and to find the optimal design solution.
+The thruster's nozzle, propellant, and chamber conditions each have a huge impact on performance. The fluid mechanics that model engine effectiveness are pretty complicated, unfortunately. The purpose of this script is to make it easy to see how tweaks in nozzle geometry, propellants, and chamber conditions affect performance in order to find the optimal design solution.
 
 ## Scope
 1. Simulate the performance of a thruster in space for a given set of parameters and output performance metrics.
