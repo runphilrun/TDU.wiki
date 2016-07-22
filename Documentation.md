@@ -58,12 +58,13 @@ Upon startup, the tool creates Prop, Nozzle, and Chamber objects based on `confi
 ## Input
 command line
 
-Expansion ratio is independent of At or Ae input values. To set expansion ratio based on two areas, use the `Nozzle.set_e()` method.
-
 ## Output
 save to file
 graphs
 raw output
+
+Ae and At are computed/updated upon retrieval
+
 ***
 # Calculations
 For equations and derivations, see *[[Theory|Theory]].*
