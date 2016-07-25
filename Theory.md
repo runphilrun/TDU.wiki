@@ -1,6 +1,6 @@
 This page renders much more beautifully on STEMN.
 
-> [CLICK HERE TO VIEW THIS PROJECT ON STEMN](https://stemn.com/projects/thruster-design-tool/) <
+\> [CLICK HERE TO VIEW THIS PROJECT ON STEMN](https://stemn.com/projects/thruster-design-tool/) <
 
 ### Table of Contents
 * [References](#references)
