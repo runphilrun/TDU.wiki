@@ -117,7 +117,7 @@ CF= v2eAepcAtVe+ peAepcAtF= CFAtpcCF= ve2AepcAtVe+ peAepcAtF= CFAtpc
 
 Note that thrust coefficient is defined by variables that may all be easily measured from an experimental system. Alternatively, we may choose to measure thrust as a force and from CF we can solve for the exit velocity.
 
-## Massive Headaches
+### Massive Headaches
 Don't forget that nozzles have mass! This is critical when optimizing nozzles designed for space application. Since the "optimal" nozzle has infinite area ratio, we run into a trade-off between performance and size. For small satellites, physical size matters along with the mass in order to leave some of both left over within the CubeSat envelope for, you know, the important stuff.
 
 For simplicity, let's assume that our nozzle is a truncated hollow cone with a 15 degree half-angle, constant thickness. (15 deg. half-angle is a pretty standard choice here.) 
