@@ -14,11 +14,11 @@ This page renders much more beautifully on STEMN.
 * [Representing Performance](#no-calculation-without-representation)
 
 ### References 
-*Rocket Propulsion Elements, 8th Edition* by George P. Sutton & Oscar Biblarz (2010).
+[*Rocket Propulsion Elements, 8th Edition*](https://smile.amazon.com/Rocket-Propulsion-Elements-George-Sutton/dp/0470080248) by George P. Sutton & Oscar Biblarz (2010).
 
-*Rocket Propulsion* by Prof. K. Ramamurthi, Department of Mechanical Engineering, IIT Madras.
+[*Rocket Propulsion*](https://www.youtube.com/playlist?list=PLW-J_ZrFkJXfzW2gSQgcx8nzbd3-7nEum) by Prof. K. Ramamurthi, Department of Mechanical Engineering, IIT Madras.
 
-*The Beginner's Guide to Aeronautics* by NASA Glenn Research Center.
+[*The Beginner's Guide to Aeronautics*](https://www.grc.nasa.gov/www/k-12/airplane/index.html) by NASA Glenn Research Center.
 
 ### Assumptions
 Throughout this analysis we will assume that the thruster behaves as an ideal rocket, as described by the assumptions listed below (Sutton, Chapter 3.1).
