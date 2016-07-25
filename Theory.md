@@ -4,7 +4,14 @@ This page renders much more beautifully on STEMN.
 
 ### Table of Contents
 * [References](#references)
-* [Assumptions for ideal rocket](#assumptions)
+* [Assumptions](#assumptions)
+* [Delta V & Isp](#delta-v-isp-and-you)
+* [Unknowns](#what-about-those-pesky-unknowns)
+* [Nozzle Basics](#nozzles-101)
+* [Throat Conditions](#throat-conditions-brace-yourself)
+* [Thrust](#thrust-issues)
+* [Mass Tradeoff](#massive-headaches)
+* [Representing Performance](#no-calculation-without-representation)
 
 ### References 
 *Rocket Propulsion Elements, 8th Edition* by George P. Sutton & Oscar Biblarz (2010).
