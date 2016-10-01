@@ -12,16 +12,14 @@ Currently TDU only supports the design of cold-gas thrusters, but may be extende
 
 See *Features* in *[[Documentation|Documentation]]* for a complete list of implemented and intended features.
 
-## Documentation
-See *[[Documentation|Documentation]].*
 
-# Miscellaneous
-> This section of the wiki is reserved for other concepts or rationale regarding the intent or purpose of this tool (and other meta).
+## How was the math verified?
+Output values such as Mach number, temperature ratio, pressure ratio, etc. were verified by running the program for Air at STP and comparing the results to [NASA Report 1135](http://www.nasa.gov/sites/default/files/734673main_Equations-Tables-Charts-CompressibleFlow-Report-1135.pdf)
 
 ## Why Python?
 When approaching engine design, especially with respect to the nozzle, there are many interconnected mathematical relationships that must be considered, and changing one parameter is not always trivial. A script is perfectly suited to perform this job: given a set of inputs that may be varied, compute nozzle performance characteristics. 
 
-While Matlab, Mape or Mathematica are just as capable to do this, I intend to write this script in Python. Python is free, cross-platform, and extensible. For this project, I'll utilize WinPython 3.4.4.2 which includes SciPy, NumPy, SymPy, and matplotlib libraries.
+While Matlab, Maple or Mathematica are just as capable to do this, I intend to write this script in Python. Python is free, cross-platform, and extensible. For this project, I'll utilize WinPython 3.4.4.2 which includes SciPy, NumPy, SymPy, and matplotlib libraries.
 
 ## What about electric propulsion?
 I do not intend to argue that a cold-gas thruster is the most efficient propulsion method for satellites, especially small ones. A cold-gas or resistojet thruster does have key advantages, though.
