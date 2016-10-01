@@ -5,7 +5,7 @@ The purpose of this Thruster Design Utility (TDU) is to make it easy to see how 
 
 Currently TDU only supports the design of cold-gas thrusters, but may be extended to include heat transfer models and more complicated chamber conditions.
 
-## Scope
+## Objectives
 1. Simulate the performance of a thruster in space for a given set of parameters and output performance metrics.
 2. Output simulation data in a useful manner.
 3. Allow the user to easily tweak parameters.
