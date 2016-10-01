@@ -16,10 +16,19 @@ See *Features* in *[[Documentation|Documentation]]* for a complete list of imple
 ## How was the math verified?
 Output values such as Mach number, temperature ratio, pressure ratio, etc. were verified by running the program for Air at STP and comparing the results to [NASA Report 1135](http://www.nasa.gov/sites/default/files/734673main_Equations-Tables-Charts-CompressibleFlow-Report-1135.pdf)
 
-## Why Python?
+## Justification for languages
+### Python
 When approaching engine design, especially with respect to the nozzle, there are many interconnected mathematical relationships that must be considered, and changing one parameter is not always trivial. A script is perfectly suited to perform this job: given a set of inputs that may be varied, compute nozzle performance characteristics. 
 
-While Matlab, Maple or Mathematica are just as capable to do this, I intend to write this script in Python. Python is free, cross-platform, and extensible. For this project, I'll utilize WinPython 3.4.4.2 which includes SciPy, NumPy, SymPy, and matplotlib libraries.
+Python is free, cross-platform, and extensible. For this project, I'll utilize WinPython 3.4.4.2 which includes SciPy, NumPy, SymPy, and matplotlib libraries.
+
+### Matlab
+I am most proficient in Matlab, so it is used to initially write and verify the math. I intend to port the math to Python when it is verified and complete.
+
+### Visual Basic
+A GUI is easy to make in Visual Basic, so explorations into UI are made there. Once a good idea of GUI is blocked out in VB, I intend to look into GUI creation with Python and use lessons learned from VB to make a Python GUI. Additional advantages to using VB include packaging it in a single .EXE.
+
+
 
 ## What about electric propulsion?
 I do not intend to argue that a cold-gas thruster is the most efficient propulsion method for satellites, especially small ones. A cold-gas or resistojet thruster does have key advantages, though.
