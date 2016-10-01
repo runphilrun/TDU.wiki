@@ -1,12 +1,9 @@
 # Introduction
-Small satellites such as CubeSats require propulsion systems in order to perform orbital maneuvers in Low Earth Orbit (LEO), and the average lifespan of a CubeSat in LEO at an altitude of 400 km is about 4 years. The mission lifetime of such vehicles could be extended by years or even decades given the ability to execute short maneuvers which compensate for orbital decay. A delta-V impulse of roughly 100-300 m/s is sufficient to prolong a CubeSat’s orbit or deorbit the craft from LEO. RIT Space Exploration is pursuing a project which requires a 100 m/s impulse in LEO.
+It's a tricky business to make things move in space. One method of spacecraft propulsion is by releasing a pressurized gas through a converging-diverging nozzle, called a "cold-gas" thruster. Other methods extend this idea by heating the propellant gas before it reaches the nozzle, such as resistojet and arcjet thrusters, and even combustion rocket engines utilize converging-diverging nozzles. The fluid mechanics that model engine performance are pretty complicated and time-consuming to do by hand.
 
-A resistojet is a method of propulsion by which an inert gas stored at ambient temperature, a.k.a. a “cold-gas,” is released from a pressurized vessel (or driven by a pump) is heated by an electric heating element before being expelled out of a nozzle. This system, known as an electrothermal rocket engine, is advantageous for use by small satellites since the engines may be small in size, have few moving parts, and do not use combustible fuels. Resistojet engines produce less thrust than chemical rocket engines, but are more efficient, do not require ignition, and are easy to store for long periods.
+The purpose of this Thruster Design Utility (TDU) is to make it easy to see how tweaks in nozzle geometry, propellants, and chamber conditions affect performance in order to find the optimal design solution of a spacecraft thruster.
 
-The end goal for this project is to design and fabricate a resistojet electrothermal engine (using air or helium as fuel) for use by a 1U or 3U CubeSat, with preference to 1U, and a test stand to quantify the performance of the engine.
-
-# This tool
-The thruster's nozzle, propellant, and chamber conditions each have a huge impact on performance. The fluid mechanics that model engine effectiveness are pretty complicated, unfortunately. The purpose of this script is to make it easy to see how tweaks in nozzle geometry, propellants, and chamber conditions affect performance in order to find the optimal design solution.
+Currently TDU only supports the design of cold-gas thrusters, but may be extended to include heat transfer models and more complicated chamber conditions.
 
 ## Scope
 1. Simulate the performance of a thruster in space for a given set of parameters and output performance metrics.
