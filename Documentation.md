@@ -1,3 +1,4 @@
+# THIS SECTION IS OUT OF DATE. UPDATES IN PROGRESS.
 # Using the Tool
 
 1. Load desired nozzle, propellant, and chamber values into `config.ini`
