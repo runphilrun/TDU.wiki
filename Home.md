@@ -16,7 +16,7 @@ See *Features* in *[[Documentation|Documentation]]* for a complete list of imple
 ## How was the math verified?
 Output values such as Mach number, temperature ratio, pressure ratio, etc. were verified by running the program for Air at STP and comparing the results to [[NASA Report 1135|http://www.nasa.gov/sites/default/files/734673main_Equations-Tables-Charts-CompressibleFlow-Report-1135.pdf]].
 
-## Justification for languages
+## Which language(s) will be used?
 ### Python
 When approaching engine design, especially with respect to the nozzle, there are many interconnected mathematical relationships that must be considered, and changing one parameter is not always trivial. A script is perfectly suited to perform this job: given a set of inputs that may be varied, compute nozzle performance characteristics. 
 
