@@ -14,7 +14,7 @@ See *Features* in *[[Documentation|Documentation]]* for a complete list of imple
 
 
 ## How was the math verified?
-Output values such as Mach number, temperature ratio, pressure ratio, etc. were verified by running the program for Air at STP and comparing the results to [NASA Report 1135](http://www.nasa.gov/sites/default/files/734673main_Equations-Tables-Charts-CompressibleFlow-Report-1135.pdf)
+Output values such as Mach number, temperature ratio, pressure ratio, etc. were verified by running the program for Air at STP and comparing the results to [[NASA Report 1135|http://www.nasa.gov/sites/default/files/734673main_Equations-Tables-Charts-CompressibleFlow-Report-1135.pdf]].
 
 ## Justification for languages
 ### Python
@@ -37,4 +37,4 @@ I do not intend to argue that a cold-gas thruster is the most efficient propulsi
 * Thrust is greater than an electric (hall-effect or ion) engine, and may be throttled.
 
 ## Let me see the math!
-See *[[Theory|Theory]].*
+[[Here you go!|Theory]]
